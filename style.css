@@ -269,3 +269,46 @@ a { color: var(--navy-2); }
 @media (min-width: 720px) { .sub { max-width: 46em; } }
 .nw { white-space: nowrap; }
 .footer-license { font-size: 0.75rem; color: #aab4c8; margin-top: 8px; }
+
+/* ---- 卸販売（B2B・英語メイン） ---- */
+.hero-b2b { margin: 14px 0 0; font-size: 0.8rem; }
+.hero-b2b a { color: #cfd6e4; text-decoration: none; border-bottom: 1px solid rgba(207, 214, 228, 0.4); padding: 2px 2px; letter-spacing: 0.04em; }
+.hero-b2b a:hover { color: #fff; border-bottom-color: #fff; }
+
+.wholesale { background: #0f172a; color: #e2e8f0; border-top: 6px solid var(--gold); scroll-margin-top: 0; }
+.wrap-wide { max-width: 960px; }
+.wholesale h2 { color: #fff; border-left-color: var(--gold); font-size: 1.5rem; overflow-wrap: anywhere; }
+.ws-tag { margin: 0 0 8px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+.ws-sub { margin: 10px 0 2px; color: #e2e8f0; font-size: 0.95rem; }
+.ws-ja { margin: 4px 0 0; color: #94a3b8; font-size: 0.8rem; line-height: 1.6; }
+.ws-head { margin-bottom: 22px; }
+
+.ws-cards { display: grid; gap: 12px; }
+.ws-card { background: #1e293b; border: 1px solid #334155; border-top: 4px solid var(--gold); border-radius: var(--radius); padding: 16px; min-width: 0; }
+.ws-card h3 { margin: 0 0 6px; font-size: 1.05rem; color: #fff; line-height: 1.4; }
+.ws-card p { margin: 0; font-size: 0.9rem; color: #cbd5e1; overflow-wrap: anywhere; }
+.ws-card p.ws-ja { margin-top: 8px; color: #94a3b8; font-size: 0.78rem; }
+
+.ws-h3 { margin: 28px 0 10px; font-size: 1.15rem; color: #fff; }
+.ws-h3-ja { font-size: 0.8rem; font-weight: 500; color: #94a3b8; margin-left: 6px; }
+.ws-terms { margin: 0; background: #1e293b; border: 1px solid #334155; border-radius: var(--radius); overflow: hidden; }
+.ws-terms > div { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 12px 14px; border-bottom: 1px solid #334155; }
+.ws-terms > div:last-child { border-bottom: 0; }
+.ws-terms dt { font-weight: 700; color: var(--gold); font-size: 0.9rem; }
+.ws-terms dd { margin: 0; color: #e2e8f0; font-size: 0.92rem; overflow-wrap: anywhere; }
+.ws-terms small { display: block; color: #94a3b8; font-size: 0.78rem; font-weight: 400; margin-top: 2px; }
+
+.ws-cta { margin-top: 28px; background: #1e293b; border: 1px solid #334155; border-radius: var(--radius); padding: 20px 16px; text-align: center; }
+.ws-cta h3 { margin: 0; font-size: 1.2rem; color: #fff; line-height: 1.4; }
+.ws-cta p { margin: 8px auto 0; max-width: 40em; font-size: 0.92rem; color: #cbd5e1; }
+.ws-cta p.ws-ja { color: #94a3b8; font-size: 0.8rem; margin-top: 4px; }
+.ws-cta p.ws-cta-ja { color: #cbd5e1; font-size: 0.85rem; margin-top: 2px; }
+.ws-btns { display: grid; gap: 10px; margin: 18px auto 0; max-width: 420px; }
+.btn-ig { background: linear-gradient(45deg, #f09433, #dc2743 55%, #bc1888); color: #fff; }
+
+@media (min-width: 720px) {
+  .ws-cards { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .ws-terms > div { grid-template-columns: 14em 1fr; gap: 16px; align-items: start; }
+  .ws-btns { grid-template-columns: repeat(3, 1fr); max-width: 640px; }
+  .wholesale h2 { font-size: 1.7rem; }
+}
