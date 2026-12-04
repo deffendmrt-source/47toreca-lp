@@ -74,6 +74,9 @@
     var host = document.getElementById("tables");
     host.replaceChildren(renderTable(t, v));
     document.getElementById("updated").textContent = updatedText(t);
+    // 未開封BOXの注意事項・相談ボタンは、BOXタブを開いているときだけ表示する
+    var notes = document.getElementById("box-notes");
+    if (notes) notes.hidden = id !== "box";
   }
 
   function init(m) {
