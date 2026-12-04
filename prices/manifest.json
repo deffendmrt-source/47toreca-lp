@@ -15,9 +15,11 @@
     {
       "id": "box",
       "label": "未開封BOX",
-      "date": null,
+      "date": "2026-12-04",
       "updated_at": null,
-      "images": []
+      "images": [
+        "prices/box.webp"
+      ]
     },
     {
       "id": "pack",
