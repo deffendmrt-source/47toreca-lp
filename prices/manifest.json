@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:40:31+09:00",
+  "generated_at": "2026-12-08T14:30:24+09:00",
   "tables": [
     {
       "id": "psa10",
@@ -15,7 +15,7 @@
     {
       "id": "box",
       "label": "未開封BOX",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "updated_at": null,
       "images": [
         "prices/box.webp"
