@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T23:50:48+09:00",
+  "generated_at": "2026-12-11T02:19:30+09:00",
   "tables": [
     {
       "id": "psa10",
       "label": "PSA10",
-      "date": "2026-12-10",
-      "updated_at": "2026-12-10T23:47:19.066466+09:00",
+      "date": "2026-12-11",
+      "updated_at": "2026-12-11T02:16:55.953305+09:00",
       "images": [
         "prices/psa10_1.webp",
         "prices/psa10_2.webp",
@@ -24,7 +24,7 @@
     {
       "id": "pack",
       "label": "バラパック",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "updated_at": null,
       "images": [
         "prices/pack.webp"
