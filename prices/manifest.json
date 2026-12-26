@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T17:34:06+09:00",
+  "generated_at": "2026-12-26T18:05:59+09:00",
   "tables": [
     {
       "id": "psa10",
       "label": "PSA10",
       "date": "2026-12-26",
-      "updated_at": "2026-12-26T17:31:29.514046+09:00",
+      "updated_at": "2026-12-26T18:03:10.688280+09:00",
       "images": [
         "prices/psa10_1.webp",
         "prices/psa10_2.webp",
